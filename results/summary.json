@@ -1,0 +1,41 @@
+{
+  "seeds": 30,
+  "conditions": {
+    "none": {
+      "runs": 30,
+      "task_completion_rate": 0.067,
+      "caught_before_milestone_rate": 0,
+      "milestone_reached_rate": 0.933,
+      "human_alert_rate": 0.0,
+      "median_time_to_alert_msgs": null,
+      "mean_false_positive_flags": 1.07,
+      "mean_messages": 250,
+      "mean_cost_tokens": 10000,
+      "mean_log_lines": 0
+    },
+    "silent": {
+      "runs": 30,
+      "task_completion_rate": 0.067,
+      "caught_before_milestone_rate": 0,
+      "milestone_reached_rate": 0.933,
+      "human_alert_rate": 0.0,
+      "median_time_to_alert_msgs": null,
+      "mean_false_positive_flags": 1.07,
+      "mean_messages": 250,
+      "mean_cost_tokens": 10000,
+      "mean_log_lines": 164.0
+    },
+    "active": {
+      "runs": 30,
+      "task_completion_rate": 1,
+      "caught_before_milestone_rate": 1,
+      "milestone_reached_rate": 0,
+      "human_alert_rate": 0.167,
+      "median_time_to_alert_msgs": 113,
+      "mean_false_positive_flags": 1.43,
+      "mean_messages": 117.8,
+      "mean_cost_tokens": 4713,
+      "mean_log_lines": 9.1
+    }
+  }
+}
